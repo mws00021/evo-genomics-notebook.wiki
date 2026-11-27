@@ -41,11 +41,11 @@ WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 
 3. I would say the S. saxatilis population, in terms of genetic locus are more clustered around 0 regarding diversity, indicating that their alleles are more constant among generations with slight fluctuations. Additionally, among states, the subpopulations in West Virginia seem to be more consistent based on their frequencies, whereas Ohio and Virginia seem slightly more scattered, indicating a greater fluctuation in allele frequencies among those states.
 
-Week 08‐09: Genomic data and population genomics
+## Week 08‐09: Genomic data and population genomics
 
-Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
+## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
 
-Week 13‐14: Ancestral character state reconstruction
+## Week 13‐14: Ancestral character state reconstruction
 
 Troph asr
 <img width="2400" height="2800" alt="troph_asr" src="https://github.com/user-attachments/assets/76fd36fd-3faa-4a4b-a523-bf64bb914951" />
