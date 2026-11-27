@@ -46,6 +46,7 @@ Week 08‐09: Genomic data and population genomics
 Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
 
 Week 13‐14: Ancestral character state reconstruction
+
 Troph asr
 <img width="2400" height="2800" alt="troph_asr" src="https://github.com/user-attachments/assets/76fd36fd-3faa-4a4b-a523-bf64bb914951" />
 Troph simmap
