@@ -40,3 +40,22 @@ VA    VA 0.03671553 0.08497867 0.4264113      0.4321   6.0000000
 WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 
 3. I would say the S. saxatilis population, in terms of genetic locus are more clustered around 0 regarding diversity, indicating that their alleles are more constant among generations with slight fluctuations. Additionally, among states, the subpopulations in West Virginia seem to be more consistent based on their frequencies, whereas Ohio and Virginia seem slightly more scattered, indicating a greater fluctuation in allele frequencies among those states.
+
+Week 08‐09: Genomic data and population genomics
+
+Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
+
+Week 13‐14: Ancestral character state reconstruction
+Troph asr
+<img width="2400" height="2800" alt="troph_asr" src="https://github.com/user-attachments/assets/76fd36fd-3faa-4a4b-a523-bf64bb914951" />
+Troph simmap
+<img width="2400" height="2800" alt="troph_simmap" src="https://github.com/user-attachments/assets/24402c1f-2ab5-4627-9d17-63c2b595b389" />
+Callus asr
+<img width="2400" height="2800" alt="callus_asr" src="https://github.com/user-attachments/assets/d8aeefdd-9ec3-40a5-938d-2c5ac66073cc" />
+Mentum asr
+<img width="2400" height="2800" alt="mentum_asr" src="https://github.com/user-attachments/assets/dc4afa43-1ebc-4efe-acff-c1d79a013e8b" />
+ltype asr
+<img width="2400" height="2800" alt="ltype_asr" src="https://github.com/user-attachments/assets/2b2b2153-7b79-4bdb-bc87-9839acab9519" />
+lobe asr
+<img width="2400" height="2800" alt="lobe_asr" src="https://github.com/user-attachments/assets/0992839e-bb05-4753-8abc-031d87c50a71" />
+
