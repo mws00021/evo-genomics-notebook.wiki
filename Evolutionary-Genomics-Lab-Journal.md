@@ -60,3 +60,7 @@ ltype asr
 lobe asr
 <img width="2400" height="2800" alt="lobe_asr" src="https://github.com/user-attachments/assets/0992839e-bb05-4753-8abc-031d87c50a71" />
 
+1. Based on the results, ER receives higher AIC weight. This indicates that the floral structures were gained and lost at similar rates because the numerical results do not indicate any massive differences.
+2. Full mycoheterotrophy independently evolved from partial mycoheterotrophy two times in Corallorhiza. 
+3. The most likely trophic mode for the ancestor or Coralloriza is the partial myocheterotrophy mode. The Coralloriza striata is most likely fully myotechetoerotphy mode, with the C. macaluta species being mixed between both modes.
+4. I could see ancestral reconstruction helping with my research involving yeast. This is because if I needed to look at different mutants or altered genes, I could determine how frequently a trait or function has occurred within the species.
