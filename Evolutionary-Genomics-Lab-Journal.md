@@ -44,6 +44,8 @@ WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 ## Week 08‐09: Genomic data and population genomics
 
 ## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
+<img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
+<img width="425" height="380" alt="image" src="https://github.com/user-attachments/assets/ad82831c-0929-4a19-a8b8-4b342a194f30" />
 
 ## Week 13‐14: Ancestral character state reconstruction
 
