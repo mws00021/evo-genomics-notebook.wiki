@@ -42,6 +42,11 @@ WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 3. I would say the S. saxatilis population, in terms of genetic locus are more clustered around 0 regarding diversity, indicating that their alleles are more constant among generations with slight fluctuations. Additionally, among states, the subpopulations in West Virginia seem to be more consistent based on their frequencies, whereas Ohio and Virginia seem slightly more scattered, indicating a greater fluctuation in allele frequencies among those states.
 
 ## Week 08‐09: Genomic data and population genomics
+<img width="430" height="318" alt="PCA Plot 12126" src="https://github.com/user-attachments/assets/3d413e65-eb33-4d8a-a636-da34c4ebcb98" />
+<img width="430" height="318" alt="Heatmap 12126" src="https://github.com/user-attachments/assets/98b4f8de-efff-4097-b5bb-2d2483804f67" />
+<img width="949" height="484" alt="image" src="https://github.com/user-attachments/assets/eb9022dd-e420-4186-a3c2-1c3b4d2cfaf4" />
+<img width="430" height="318" alt="Locus 12126" src="https://github.com/user-attachments/assets/20ce076e-faa3-4560-82d2-9cca43512601" />
+<img width="430" height="318" alt="Isolation by Distance 12126" src="https://github.com/user-attachments/assets/76461e03-855c-4476-9b8a-ea6bef23082a" />
 
 ## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
 <img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
