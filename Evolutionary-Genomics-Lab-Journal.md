@@ -48,6 +48,31 @@ WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 <img width="430" height="318" alt="Locus 12126" src="https://github.com/user-attachments/assets/20ce076e-faa3-4560-82d2-9cca43512601" />
 <img width="430" height="318" alt="Isolation by Distance 12126" src="https://github.com/user-attachments/assets/76461e03-855c-4476-9b8a-ea6bef23082a" />
 
+Independent Challenge
+
+<img width="422" height="107" alt="image" src="https://github.com/user-attachments/assets/b73edc11-4d7c-4837-b047-61be21a23363" />
+<img width="423" height="104" alt="image" src="https://github.com/user-attachments/assets/c5e979bf-9305-4d4f-a3ca-0d77468d7ef5" />
+<img width="422" height="105" alt="image" src="https://github.com/user-attachments/assets/141d376b-2aea-435c-b4d0-cba036fabef0" />
+<img width="428" height="380" alt="image" src="https://github.com/user-attachments/assets/635e9215-a87c-434a-a85b-eff56e3dd6e9" />
+
+
+                             sample population cluster max_posterior
+fastp-OH-LV-2-1     fastp-OH-LV-2-1      OH-LV       3             1
+fastp-OH-LV-2-2     fastp-OH-LV-2-2      OH-LV       1             1
+fastp-OH-LV-2-3     fastp-OH-LV-2-3      OH-LV       1             1
+fastp-OH-LV-2-4     fastp-OH-LV-2-4      OH-LV       1             1
+fastp-OH-LV-2-5     fastp-OH-LV-2-5      OH-LV       1             1
+fastp-VA-BHG-DS-1 fastp-VA-BHG-DS-1     VA-BHG       2             1
+fastp-VA-BHG-DS-2 fastp-VA-BHG-DS-2     VA-BHG       1             1
+fastp-VA-BHG-DS-3 fastp-VA-BHG-DS-3     VA-BHG       1             1
+fastp-VA-BHG-DS-4 fastp-VA-BHG-DS-4     VA-BHG       1             1
+fastp-VA-BHG-DS-5 fastp-VA-BHG-DS-5     VA-BHG       1             1
+fastp-WV-SR-P1-1   fastp-WV-SR-P1-1      WV-SR       1             1
+fastp-WV-SR-P1-2   fastp-WV-SR-P1-2      WV-SR       1             1
+fastp-WV-SR-P1-3   fastp-WV-SR-P1-3      WV-SR       1             1
+fastp-WV-SR-P1-4   fastp-WV-SR-P1-4      WV-SR       1             1
+fastp-WV-SR-P1-5   fastp-WV-SR-P1-5      WV-SR       1             1
+
 ## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
 <img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
 <img width="425" height="380" alt="image" src="https://github.com/user-attachments/assets/ad82831c-0929-4a19-a8b8-4b342a194f30" />
