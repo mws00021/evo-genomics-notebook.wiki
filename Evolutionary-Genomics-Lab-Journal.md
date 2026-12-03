@@ -63,8 +63,18 @@ Independent Challenge
 <img width="418" height="195" alt="image" src="https://github.com/user-attachments/assets/a93d2158-2f05-4e2d-b0fe-111feea96626" />
 
 ## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
+<img width="428" height="380" alt="image" src="https://github.com/user-attachments/assets/9b6e6110-3ef5-4057-9f2c-20722bb27c6c" />
+<img width="429" height="379" alt="image" src="https://github.com/user-attachments/assets/ef1c8792-b0e1-4385-bafa-5b052c6a1190" />
 <img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
+<img width="426" height="378" alt="image" src="https://github.com/user-attachments/assets/be61cacc-7456-4e71-969f-23d79ca4fc7f" />
+<img width="428" height="377" alt="image" src="https://github.com/user-attachments/assets/0896d3df-98b6-48b4-b4f1-33a8a470ee7c" />
 <img width="425" height="380" alt="image" src="https://github.com/user-attachments/assets/ad82831c-0929-4a19-a8b8-4b342a194f30" />
+
+Questions
+1. Based on the 5-gene and 272-gene ASTRAL species trees, the node support values increase, and the Q2 (alternative 1) and Q3 (alternative 2) values in the pie chart increase, while Q1 (main topology) decreases. 5 loci are insufficient for summary coalescent methods because the sample size is too small to determine the accuracy of lineages with 272 loci accounting for more variability.
+2. Looking at the Corallorhiza-maculata-var-mexicana_S17 node, Q2 and Q3 are relatively equal to each other. This suggests that those two represent a classic ILS rather than introgression, hybridization, or a systematic error.
+3. The node dividing Corallorhiza-maculata-var-occidentalis_S15 and Corallorhiza-maculata-var-maculata2_S36 from Corallorhiza-mertensiana_S30 has an ASTRAL value of 0.401283 that differs from the supermatrix value of 70. Yes, the supermatrix tree shows 100% Ultrafast Bootstrap support for a node that exhibits high quartet discordance in ASTRAL. Supermatrix analyses can yield high support for incorrect topologies in the presence of ILS because even if the gene alignments are based on mathematical logic, what actually occurs historically in reality cannot be known for certain.
+4. I can, and the genus that appears to be paraphyletic is Oreorchis. It is discussed in the Bot J Linn Soc paper as the authors conducted nuclear-based analyses that suggest that Corallorhiza is monophyletic while Oreorchis is paraphorletic as it diverges from Corallorhiza, meaning not all of the species associated with a common ancestor for that genus are accounted for.
 
 ## Week 13‐14: Ancestral character state reconstruction
 
