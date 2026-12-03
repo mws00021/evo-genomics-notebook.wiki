@@ -68,7 +68,6 @@ Independent Challenge
 <img width="428" height="380" alt="image" src="https://github.com/user-attachments/assets/ff030493-8bbb-4a2f-83f2-175b6ee33e88" />
 <img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
 <img width="426" height="378" alt="image" src="https://github.com/user-attachments/assets/be61cacc-7456-4e71-969f-23d79ca4fc7f" />
-<img width="428" height="377" alt="image" src="https://github.com/user-attachments/assets/0896d3df-98b6-48b4-b4f1-33a8a470ee7c" />
 <img width="425" height="380" alt="image" src="https://github.com/user-attachments/assets/ad82831c-0929-4a19-a8b8-4b342a194f30" />
 
 Questions
