@@ -48,6 +48,12 @@ WV    WV 0.05583188 0.06413520 0.1307114      0.8705   0.7777778
 <img width="430" height="318" alt="Locus 12126" src="https://github.com/user-attachments/assets/20ce076e-faa3-4560-82d2-9cca43512601" />
 <img width="430" height="318" alt="Isolation by Distance 12126" src="https://github.com/user-attachments/assets/76461e03-855c-4476-9b8a-ea6bef23082a" />
 
+Questions
+A. A BAM file is a binary alignment map file that contains information about sequence reads and their alignment regarding the reference genome. A VCF file is a variant cell format file that consists of genetic variants compared to a reference genome. You can view both a BAM file and a VCF file from the command line.
+B. Based on the PCA clustering and Fst heatmap, none of the populations have high degrees of differentiation, as the values in the heatmap are negative/zero and the data points on the PCA plot overlap each other. PC1 does not appear to separate geographically or by regional lineages as that 62.21% variance with the OH-LV sample seeming to influence the variation as an outlier.
+C. In an Fst outlier scan, an SNP with a high Fst value suggests that a specific gene location differs at a higher rate between populations than on a genome-wide scale. To rule out genetic drift as the primary cause of that high Fst value at that locus, I would compare it to the genome-wide Fst value as well as to other SNPs to determine whether or not it is an outlier.
+D. OH-LV shows evidence of non-random mating or selection favoring heterozygous genotypes. VA-BHG and WV-SR show no variance in Fis across loci because, with the graph being at zero, it indicates that there is no random mating or selection.
+
 Independent Challenge
 
 <img width="422" height="107" alt="image" src="https://github.com/user-attachments/assets/b73edc11-4d7c-4837-b047-61be21a23363" />
