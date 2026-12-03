@@ -65,6 +65,7 @@ Independent Challenge
 ## Week 11‐12: Phylogenomics, concatenation, and coalescent analysis
 <img width="428" height="380" alt="image" src="https://github.com/user-attachments/assets/9b6e6110-3ef5-4057-9f2c-20722bb27c6c" />
 <img width="429" height="379" alt="image" src="https://github.com/user-attachments/assets/ef1c8792-b0e1-4385-bafa-5b052c6a1190" />
+<img width="428" height="380" alt="image" src="https://github.com/user-attachments/assets/ff030493-8bbb-4a2f-83f2-175b6ee33e88" />
 <img width="428" height="381" alt="image" src="https://github.com/user-attachments/assets/bb9cbc07-5e33-468d-a69f-a57b79e48a95" />
 <img width="426" height="378" alt="image" src="https://github.com/user-attachments/assets/be61cacc-7456-4e71-969f-23d79ca4fc7f" />
 <img width="428" height="377" alt="image" src="https://github.com/user-attachments/assets/0896d3df-98b6-48b4-b4f1-33a8a470ee7c" />
